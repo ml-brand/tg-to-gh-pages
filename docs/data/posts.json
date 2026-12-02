@@ -4342,7 +4342,7 @@
     "html": "Боже, храни нейросети!<br><a href=\"https://music.yandex.ru/album/36617817/track/139137779\" rel=\"nofollow noopener noreferrer\">https://music.yandex.ru/album/36617817/track/139137779</a><br><br>И те, что это создали!<br>И те, что мне это порекомендовали (кстати о них можно почитать <a href=\"https://habr.com/ru/companies/yandex/articles/919058/\" rel=\"nofollow noopener noreferrer\">тут</a> )",
     "link": "https://t.me/powerofdata/221",
     "type": "photo",
-    "views": 2288,
+    "views": 2289,
     "forwards": 23,
     "grouped_id": null,
     "media": [
@@ -4381,7 +4381,7 @@
     "html": "<a href=\"https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct\" rel=\"nofollow noopener noreferrer\">https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct</a>",
     "link": "https://t.me/powerofdata/222",
     "type": "photo",
-    "views": 1710,
+    "views": 1711,
     "forwards": 6,
     "grouped_id": null,
     "media": [
@@ -4420,7 +4420,7 @@
     "html": "<a href=\"https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct\" rel=\"nofollow noopener noreferrer\">https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct</a>",
     "link": "https://t.me/powerofdata/223",
     "type": "photo",
-    "views": 1203,
+    "views": 1204,
     "forwards": 5,
     "grouped_id": null,
     "media": [
@@ -4912,7 +4912,7 @@
     "html": "<strong>AI для изображений и компьютерного зрения</strong><br><br>- <strong>Google Gemini 2.5 Flash Image (nano-banana)</strong>. <br>Google DeepMind официально запустила новую модель Gemini 2.5 Flash Image, известную по тестам под кодовым именем nano-banana. Это генератор и редактор изображений, который возглавил сразу 6 категорий на площадке LMArena:  общей оценке качества редактирования изображений, обойдя даже GPT-4.1 Image и Qwen Image Edit - уступил им лишь в стилизации. Особый акцент сделан на стабильности персонажей и стиле: nano-banana сохраняет облик и позу объектов при многократных редактированиях сцены, решая проблему, когда другие модели «переиначивали» персонажей при каждом новом кадре. Это открывает возможности создавать серии визуалов с одинаковыми героями и дизайном. Модель уже доступна разработчикам в AI Studio, Vertex AI и через API Gemini. [<a href=\"https://masterconcept.ai/blog/is-there-a-new-king-of-ai-image-generation-gemini-2-5-flash-image-is-here/\" rel=\"nofollow noopener noreferrer\">masterconcept.ai</a>] [<a href=\"https://habr.com/ru/news/940968/\" rel=\"nofollow noopener noreferrer\">habr.com</a>] [<a href=\"https://blog.getbind.co/2025/08/28/gemini-2-5-flash-image-nano-banana-is-amazing-heres-how-to-use-it/\" rel=\"nofollow noopener noreferrer\">blog.getbind.co</a>]<br><br>- <strong>Apple FastVLM </strong>-<strong> ультрабыстрые vision-language модели</strong>. <br>Apple анонсировала новую линейку FastVLM - мультимодальные модели с гибридным визуальным энкодером FastViTHD для ускоренной обработки изображений. Ключевая инновация - уменьшение числа визуальных токенов без потери качества: FastVLM выделяет в 4 раза меньше токенов из картинки благодаря дополнительному этапу downsampling в энкодере. В результате, по сравнению с LLaVA-1.5, достигается ускорение Time-To-First-Token в ~3,2 раза при сопоставимом уровне точности. FastVLM показал превосходство на ряде бенчмарков (TextVQA, DocVQA) и обходит конкурентные open-source модели (ConvLLaVA, Cambrian-1) по сочетанию разрешения, скорости и качества. Модели FastVLM доступны на Hugging Face и обучены на единичном узле (8×H100) всего за ~30 минут базовой стадии. В перспективе технология FastViTHD может лечь в основу ускоренных мультимодальных сервисов Apple. [<a href=\"https://www.marktechpost.com/2025/09/02/apple-researchers-introduce-fastvlm-achieving-state-of-the-art-resolution-latency-accuracy-trade-off-in-vision-language-models/\" rel=\"nofollow noopener noreferrer\">marktechpost.com</a>]",
     "link": "https://t.me/powerofdata/239",
     "type": "photo",
-    "views": 728,
+    "views": 729,
     "forwards": 4,
     "grouped_id": null,
     "media": [
@@ -5222,7 +5222,7 @@
     "html": "<a href=\"https://openai.com/index/gpt-5-1/\" rel=\"nofollow noopener noreferrer\">https://openai.com/index/gpt-5-1/</a>",
     "link": "https://t.me/powerofdata/249",
     "type": "photo",
-    "views": 1820,
+    "views": 1821,
     "forwards": 1,
     "grouped_id": null,
     "media": [
@@ -5245,7 +5245,7 @@
     "html": "ML-инженер не обязан лететь на NeurIPS. Но может, если хочет. Я выберу того, кто хочет.<br><br>🎯 Забегай к нам на ML Global Recap 11 декабря, обсудим:<br>➖ NeurlPS<br>➖ CIKM и RecSys и тренды в рекомендательных технологиях<br>➖ ICLR и тренды в компьютерном зрении <br>➖ ICLR и ACL и тренды в NLP<br>➖ Interspeech и тренды в технологиях распознавания речи<br><br>Со всех конф 2025 года везли вам самые интересные папиры<br>О них и куча нетворка: 11 декабря | 18:00 | Москва и онлайн<br>🔗 Подробная программа и регистрация по <a href=\"https://events.yandex.ru/events/ml-global-recap/11-dec-2025?utm_source=tg&amp;utm_medium=owned_media&amp;utm_campaign=recap2025_10_promo&amp;utm_content=ods\" rel=\"nofollow noopener noreferrer\">ссылке</a>.",
     "link": "https://t.me/powerofdata/250",
     "type": "text",
-    "views": 2115,
+    "views": 2116,
     "forwards": 9,
     "grouped_id": null,
     "media": [
@@ -5284,7 +5284,7 @@
     "html": "Для тех кто хочет зеркалировать свой тг-канал без гемора<br>Сделал <a href=\"https://github.com/ml-brand/tg-to-gh-pages\" rel=\"nofollow noopener noreferrer\">небольшой проект:</a> форкаете, сохраняете креды в github secrets и на github pages получаете веб-ленту тг-канала. Посты забираются раз в час (можно менять) через github actions. Не нужны впс-ки, домены и тп.<br><br>Примеры как работает:<br>• <a href=\"https://ml-brand.github.io/stuffyNLP/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/stuffyNLP/</a><br>• <a href=\"https://ml-brand.github.io/RecSysChannel/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/RecSysChannel/</a><br>• <a href=\"https://ml-brand.github.io/timeforcv/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/timeforcv/</a><br>• <a href=\"https://ml-brand.github.io/speechinfo/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/speechinfo/</a><br>• <a href=\"https://ml-brand.github.io/DriverNotFound/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/DriverNotFound/</a><br>• <a href=\"https://ml-brand.github.io/MLunderhood/\" rel=\"nofollow noopener noreferrer\">https://ml-brand.github.io/MLunderhood/</a><br><br>Вся инструкция в <a href=\"https://github.com/ml-brand/tg-to-gh-pages\" rel=\"nofollow noopener noreferrer\">ридми</a> проекта: можно включить автоматическое создание статической копии, rss, atom, sitemap.xml<br>2 месяца работает без сбоев. Предложения принимаются в issue и pr.<br><br>Лучше б мозг себе заблокировали (хотя видимо уже)",
     "link": "https://t.me/powerofdata/251",
     "type": "text",
-    "views": 1685,
+    "views": 1686,
     "forwards": 11,
     "grouped_id": null,
     "media": [],
@@ -5318,7 +5318,7 @@
     "html": "Друзья!<br><br><tg-emoji emoji-id=\"5379604382583129826\">🩵</tg-emoji> Мы начинаем подготовку нашей конференции по машинному обучению <a href=\"https://pmlconf.yandex.ru/2026/call-for-papers?utm_source=tg&amp;utm_medium=petr_friends&amp;utm_campaign=petya1\" rel=\"nofollow noopener noreferrer\">Practical ML Conf,</a> которая пройдет 19 сентября в Москве.<br><br>До 22 мая <a href=\"https://pmlconf.yandex.ru/2026/call-for-papers?utm_source=tg&amp;utm_medium=petr_friends&amp;utm_campaign=petya1\" rel=\"nofollow noopener noreferrer\">ждем как можно больше хардовых заявок</a> о практическом применении машинного обучения.<br><br><tg-emoji emoji-id=\"5341724673702907683\">🔳</tg-emoji> Хотим дотянуться до каждого ML-специалиста, пожалуйста, помогите с распространением.<br><br><a href=\"http://t.me/Practical_ML_Conf\" rel=\"nofollow noopener noreferrer\">Подписывайтесь</a> на новый канал конференции, там будут выходить все подробности конференции.",
     "link": "https://t.me/powerofdata/252",
     "type": "video",
-    "views": 1959,
+    "views": 1961,
     "forwards": 6,
     "grouped_id": null,
     "media": [
@@ -5361,7 +5361,7 @@
     "html": "Готовлю исследование по статьям ICML-2026, включайте нотификации, чтобы не пропустить)",
     "link": "https://t.me/powerofdata/253",
     "type": "photo",
-    "views": 1409,
+    "views": 1411,
     "forwards": 1,
     "grouped_id": null,
     "media": [
@@ -5396,7 +5396,7 @@
     "html": "Сегодня второй день постеров, если вы в Сеуле, го на кофе. <br>А пока пару чисел в карточках о ICML 2026<br><br>а интересное писали тут @MLunderhood, тут @stuffyNLP и тут @timeforCV",
     "link": "https://t.me/powerofdata/254",
     "type": "photo",
-    "views": 1264,
+    "views": 1266,
     "forwards": 2,
     "grouped_id": 14267904555686762,
     "media": [
@@ -5495,7 +5495,7 @@
     "html": "Recycle ♻️ research",
     "link": "https://t.me/powerofdata/263",
     "type": "photo",
-    "views": 1484,
+    "views": 1487,
     "forwards": 1,
     "grouped_id": null,
     "media": [
@@ -5538,7 +5538,7 @@
     "html": "",
     "link": "https://t.me/powerofdata/264",
     "type": "photo",
-    "views": 1477,
+    "views": 1480,
     "forwards": 1,
     "grouped_id": null,
     "media": [
@@ -5569,7 +5569,7 @@
     "html": "Друзья! у нас последний день регистрации на офлайн Practical ML Conf — <a href=\"https://pmlconf.yandex.ru/2026/\" rel=\"nofollow noopener noreferrer\">https://pmlconf.yandex.ru/2026/</a><br><br>Регистрируйтесь) А те, кто могут только онлайн — ждем в гости онлайн!",
     "link": "https://t.me/powerofdata/265",
     "type": "video",
-    "views": 4709,
+    "views": 4713,
     "forwards": 7,
     "grouped_id": null,
     "media": [
@@ -5604,7 +5604,7 @@
     "html": "В ночь с 7 на 8 октября дата-центр Яндекса в Сасово был серьезно повреждён из-за атаки БПЛА. Его работа полностью остановлена. Сегодня утром произошла атака на ещё один наш дата-центр, в Калуге. Часть инфраструктуры вышла из строя. Ни в Сасово, ни в Калуге сотрудники не пострадали. Сейчас на месте работают экстренные службы и наши специалисты. <br><br>Дата-центры — «железное сердце» Яндекса. Их работоспособность критична для сервисов, которые стали частью повседневной жизни людей. Миллионы пользователей проверяют пробки и строят маршруты, слушают музыку, смотрят кино, заказывают продукты и получают ответы на вопросы. Наши технологии помогают вести бизнес сотням тысяч компаний: принимать заказы, обслуживать клиентов, взаимодействовать с партнёрами.<br><br>Мы понимаем, что для наших пользователей, клиентов и партнёров каждый сбой — это нарушенные планы и невозможность сделать то, что было частью повседневной жизни или работы.<br><br>Команды Яндекса ночью и днём делают всё возможное, чтобы обеспечить работу сервисов и помочь тем, кого затронул инцидент. Сейчас это наша самая важная задача, но, к сожалению, она непростая.<br><br>Спасибо нашим сотрудникам — тем, кто находится на площадках, и тем, кто продолжает работать над восстановлением сервисов. Спасибо партнёрам за терпение и сотрудничество, а пользователям — за понимание.<br><br>Мы продолжаем оценивать состояние инфраструктуры — пока назвать сроки восстановления работы оборудования в дата-центрах очень сложно. Будем рассказывать о ситуации по мере появления информации.<br><br>Команда Яндекса <tg-emoji emoji-id=\"5379803978303290314\">❤️</tg-emoji>",
     "link": "https://t.me/powerofdata/266",
     "type": "photo",
-    "views": 860,
+    "views": 864,
     "forwards": 12,
     "grouped_id": null,
     "media": [
@@ -5651,7 +5651,7 @@
     "html": "Думал ли я в 2019 году, что в Теремке на одноразовой тарелке с блином будет написано Generative Pre-trained Transformer.<br><br>Ваша нейросеть обучена, сударь.",
     "link": "https://t.me/powerofdata/267",
     "type": "photo",
-    "views": 595,
+    "views": 600,
     "forwards": 20,
     "grouped_id": null,
     "media": [
