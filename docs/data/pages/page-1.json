@@ -7,7 +7,7 @@
     "html": "Нет, я не обиделся",
     "link": "https://t.me/powerofdata/268",
     "type": "photo",
-    "views": 566,
+    "views": 569,
     "forwards": 7,
     "grouped_id": null,
     "media": [
@@ -42,7 +42,7 @@
     "html": "Думал ли я в 2019 году, что в Теремке на одноразовой тарелке с блином будет написано Generative Pre-trained Transformer.<br><br>Ваша нейросеть обучена, сударь.",
     "link": "https://t.me/powerofdata/267",
     "type": "photo",
-    "views": 1141,
+    "views": 1144,
     "forwards": 24,
     "grouped_id": null,
     "media": [
@@ -89,7 +89,7 @@
     "html": "В ночь с 7 на 8 октября дата-центр Яндекса в Сасово был серьезно повреждён из-за атаки БПЛА. Его работа полностью остановлена. Сегодня утром произошла атака на ещё один наш дата-центр, в Калуге. Часть инфраструктуры вышла из строя. Ни в Сасово, ни в Калуге сотрудники не пострадали. Сейчас на месте работают экстренные службы и наши специалисты. <br><br>Дата-центры — «железное сердце» Яндекса. Их работоспособность критична для сервисов, которые стали частью повседневной жизни людей. Миллионы пользователей проверяют пробки и строят маршруты, слушают музыку, смотрят кино, заказывают продукты и получают ответы на вопросы. Наши технологии помогают вести бизнес сотням тысяч компаний: принимать заказы, обслуживать клиентов, взаимодействовать с партнёрами.<br><br>Мы понимаем, что для наших пользователей, клиентов и партнёров каждый сбой — это нарушенные планы и невозможность сделать то, что было частью повседневной жизни или работы.<br><br>Команды Яндекса ночью и днём делают всё возможное, чтобы обеспечить работу сервисов и помочь тем, кого затронул инцидент. Сейчас это наша самая важная задача, но, к сожалению, она непростая.<br><br>Спасибо нашим сотрудникам — тем, кто находится на площадках, и тем, кто продолжает работать над восстановлением сервисов. Спасибо партнёрам за терпение и сотрудничество, а пользователям — за понимание.<br><br>Мы продолжаем оценивать состояние инфраструктуры — пока назвать сроки восстановления работы оборудования в дата-центрах очень сложно. Будем рассказывать о ситуации по мере появления информации.<br><br>Команда Яндекса <tg-emoji emoji-id=\"5379803978303290314\">❤️</tg-emoji>",
     "link": "https://t.me/powerofdata/266",
     "type": "photo",
-    "views": 1187,
+    "views": 1189,
     "forwards": 12,
     "grouped_id": null,
     "media": [
@@ -136,7 +136,7 @@
     "html": "Друзья! у нас последний день регистрации на офлайн Practical ML Conf — <a href=\"https://pmlconf.yandex.ru/2026/\" rel=\"nofollow noopener noreferrer\">https://pmlconf.yandex.ru/2026/</a><br><br>Регистрируйтесь) А те, кто могут только онлайн — ждем в гости онлайн!",
     "link": "https://t.me/powerofdata/265",
     "type": "video",
-    "views": 4865,
+    "views": 4866,
     "forwards": 7,
     "grouped_id": null,
     "media": [
@@ -789,7 +789,7 @@
     "html": "<strong>AI для изображений и компьютерного зрения</strong><br><br>- <strong>Google Gemini 2.5 Flash Image (nano-banana)</strong>. <br>Google DeepMind официально запустила новую модель Gemini 2.5 Flash Image, известную по тестам под кодовым именем nano-banana. Это генератор и редактор изображений, который возглавил сразу 6 категорий на площадке LMArena:  общей оценке качества редактирования изображений, обойдя даже GPT-4.1 Image и Qwen Image Edit - уступил им лишь в стилизации. Особый акцент сделан на стабильности персонажей и стиле: nano-banana сохраняет облик и позу объектов при многократных редактированиях сцены, решая проблему, когда другие модели «переиначивали» персонажей при каждом новом кадре. Это открывает возможности создавать серии визуалов с одинаковыми героями и дизайном. Модель уже доступна разработчикам в AI Studio, Vertex AI и через API Gemini. [<a href=\"https://masterconcept.ai/blog/is-there-a-new-king-of-ai-image-generation-gemini-2-5-flash-image-is-here/\" rel=\"nofollow noopener noreferrer\">masterconcept.ai</a>] [<a href=\"https://habr.com/ru/news/940968/\" rel=\"nofollow noopener noreferrer\">habr.com</a>] [<a href=\"https://blog.getbind.co/2025/08/28/gemini-2-5-flash-image-nano-banana-is-amazing-heres-how-to-use-it/\" rel=\"nofollow noopener noreferrer\">blog.getbind.co</a>]<br><br>- <strong>Apple FastVLM </strong>-<strong> ультрабыстрые vision-language модели</strong>. <br>Apple анонсировала новую линейку FastVLM - мультимодальные модели с гибридным визуальным энкодером FastViTHD для ускоренной обработки изображений. Ключевая инновация - уменьшение числа визуальных токенов без потери качества: FastVLM выделяет в 4 раза меньше токенов из картинки благодаря дополнительному этапу downsampling в энкодере. В результате, по сравнению с LLaVA-1.5, достигается ускорение Time-To-First-Token в ~3,2 раза при сопоставимом уровне точности. FastVLM показал превосходство на ряде бенчмарков (TextVQA, DocVQA) и обходит конкурентные open-source модели (ConvLLaVA, Cambrian-1) по сочетанию разрешения, скорости и качества. Модели FastVLM доступны на Hugging Face и обучены на единичном узле (8×H100) всего за ~30 минут базовой стадии. В перспективе технология FastViTHD может лечь в основу ускоренных мультимодальных сервисов Apple. [<a href=\"https://www.marktechpost.com/2025/09/02/apple-researchers-introduce-fastvlm-achieving-state-of-the-art-resolution-latency-accuracy-trade-off-in-vision-language-models/\" rel=\"nofollow noopener noreferrer\">marktechpost.com</a>]",
     "link": "https://t.me/powerofdata/239",
     "type": "photo",
-    "views": 737,
+    "views": 738,
     "forwards": 4,
     "grouped_id": null,
     "media": [
@@ -1240,7 +1240,7 @@
     "html": "OpenAI открыла веса двух моделей под Apache 2.0: gpt-oss-120b и gpt-oss-20b. Они ориентированы на реальное применение, сильны в reasoning и tool use, и доступны для коммерции. <br><br>Производительность и железо.<br>• 120b показывает «почти паритет» с o4-mini на core-бенчмарках и работает на одном 80 GB GPU (H100). <br>• 20b сопоставима с o3-mini и запускается в ~16 GB памяти — вариант для edge/on-device. <br><br>Архитектура.<br>Mixture-of-Experts (MoE): 117B/21B параметров, но активных — 5.1B и 3.6B; RoPE, контекст до 128k. <br><br>Обе модели отдаются нативно MXFP4: 120b укладывается в 80 GB, 20b — в 16 GB. <br><br>Формат ответов и reasoning-уровни.<br>Используют harmony response format; поддерживают переключение «Reasoning: low/medium/high». (Важно: CoT доступен для разработчиков) <br><br>Функции: function calling/Structured Outputs, web-browsing, Python-выполнение — для агентных сценариев. <br><br>Готовы к запуску через Transformers/vLLM, а также Ollama и LM Studio; доступны через крупных inference-провайдеров (HF, Groq, Fireworks, Together, Cerebras и др.). <br><br>Microsoft добавляет оптимизированные сборки 20b на Windows (ONNX Runtime, Foundry Local, AI Toolkit for VS Code). <br><br>Модели прошли расширенные safety-оценки (включая тесты adversarial fine-tuning) и показывают сопоставимые с «фронтирными» моделями результаты на внутренних метриках; запущен Red Teaming Challenge с призовым фондом $500k.",
     "link": "https://t.me/powerofdata/225",
     "type": "text",
-    "views": 1285,
+    "views": 1286,
     "forwards": 14,
     "grouped_id": null,
     "media": [],
@@ -1753,7 +1753,7 @@
     "html": "Привет! В команде редакции, с который мы сотрудничаем в рамках великолепных каналов и некоторых хабр статей открыта <a href=\"https://yandex.ru/jobs/vacancies/pishuschiy-redaktor-21182\" rel=\"nofollow noopener noreferrer\">позиция Пишущего редактора с техническим бэкграундом</a><br><br>Будет возможность поучаствовать в работе над постами в <a href=\"https://t.me/+pIxwABkZzGFkZjNi\" rel=\"nofollow noopener noreferrer\">Душный NLP,</a> <a href=\"https://t.me/+i6zBjALhqKZkNDYy\" rel=\"nofollow noopener noreferrer\">ML Underhood,</a> <a href=\"https://t.me/+whzNdvd4rXY5N2Zi\" rel=\"nofollow noopener noreferrer\">Рекомендательная</a> и <a href=\"https://t.me/+c5JgEuDeYr84N2Ey\" rel=\"nofollow noopener noreferrer\">CV Time.</a><br>А еще ребята делают крутые хабр посты: <a href=\"https://habr.com/ru/companies/yandex/articles/854982/\" rel=\"nofollow noopener noreferrer\">1,</a> <a href=\"https://habr.com/ru/companies/yandex/articles/837360/\" rel=\"nofollow noopener noreferrer\">2,</a> <a href=\"https://habr.com/ru/companies/yandex/articles/820105/\" rel=\"nofollow noopener noreferrer\">3,</a> <a href=\"https://habr.com/ru/companies/yandex/articles/817509/\" rel=\"nofollow noopener noreferrer\">4,</a> <a href=\"https://habr.com/ru/companies/yandex/articles/805745/\" rel=\"nofollow noopener noreferrer\">5</a><br><br>Если вы или ваши друзья имеете опыт редакторской работы от 3 лет, знание сферы ИТ и, в частности, тематики ML, то <a href=\"https://yandex.ru/jobs/vacancies/pishuschiy-redaktor-21182\" rel=\"nofollow noopener noreferrer\">обязательно откликайтесь</a>",
     "link": "https://t.me/powerofdata/208",
     "type": "text",
-    "views": 2254,
+    "views": 2255,
     "forwards": 5,
     "grouped_id": null,
     "media": [],
@@ -2793,7 +2793,7 @@
     "html": "#events <br>Сегодня мы соберемся на митап<br>Подключайтесь онлайн<br><br>Трансляция начнётся в <a href=\"https://www.youtube.com/live/0ZU-FtLO4Fw?si=9WGdIaF5IZbK7i5v\" rel=\"nofollow noopener noreferrer\">18:30 вот здесь</a><br><br><br>- Автогенерация рекламных баннеров на Яндекс Маркете<br>- Нейросетевое ранжирование для рекомендательных систем<br>- Направленное шумоподавление в Алисе и как используются несколько микрофонов<br>- Подмешивания дополнительных элементов в поиске в борьбе за счастье пользователя<br><br>подробнее про программу <a href=\"https://events.yandex.ru/events/ml-party-14-03\" rel=\"nofollow noopener noreferrer\">тут</a><br>Но можно сразу залетать на <a href=\"https://www.youtube.com/live/0ZU-FtLO4Fw?si=9WGdIaF5IZbK7i5v\" rel=\"nofollow noopener noreferrer\">трансляцию</a><br><br>see you)",
     "link": "https://t.me/powerofdata/180",
     "type": "photo",
-    "views": 3774,
+    "views": 3775,
     "forwards": 9,
     "grouped_id": null,
     "media": [
@@ -2832,7 +2832,7 @@
     "html": "",
     "link": "https://t.me/powerofdata/179",
     "type": "video",
-    "views": 3125,
+    "views": 3126,
     "forwards": 13,
     "grouped_id": null,
     "media": [
@@ -3066,7 +3066,7 @@
     "html": "",
     "link": "https://t.me/powerofdata/173",
     "type": "photo",
-    "views": 3105,
+    "views": 3106,
     "forwards": 1,
     "grouped_id": null,
     "media": [
@@ -3097,7 +3097,7 @@
     "html": "Я терпел, но уже сутки прошли, а никто не написал.<br><br>Вышла Mistral 7B (The best 7B model to date, Apache 2.0)<br><br><a href=\"https://mistral.ai/news/announcing-mistral-7b/\" rel=\"nofollow noopener noreferrer\">https://mistral.ai/news/announcing-mistral-7b/</a>",
     "link": "https://t.me/powerofdata/172",
     "type": "photo",
-    "views": 3087,
+    "views": 3088,
     "forwards": 15,
     "grouped_id": null,
     "media": [
